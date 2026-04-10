@@ -1,0 +1,26 @@
+echo "# Fichiers Python temporaires
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers de log
+*.log
+
+# Environnement virtuel
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Fichiers système Windows
+Thumbs.db
+desktop.ini
+" > .gitignore
+
+git add .gitignore
+git commit -m "Ajout du fichier .gitignore pour exclure les fichiers temporaires"
